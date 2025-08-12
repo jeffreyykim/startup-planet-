@@ -1,0 +1,23 @@
+{
+  "name": "startup-planet-",
+  "version": "1.0.0",
+  "description": "a dataset of the world's most promising startups",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeffreyykim/startup-planet-.git"
+  },
+  "author": "Jeffrey Kim",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/jeffreyykim/startup-planet-/issues"
+  },
+  "homepage": "https://github.com/jeffreyykim/startup-planet-#readme",
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
